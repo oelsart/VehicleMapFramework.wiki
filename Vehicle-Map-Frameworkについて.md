@@ -10,7 +10,7 @@ https://github.com/SmashPhil/Vehicle-Framework/wiki
 
 ### テクスチャ
 あらかじめどこにマップを表示するのか決めてテクスチャを描くべきです。1マスを128pxや256pxにして、マップの大きさと車両自体の大きさを計算しながら描きましょう。  
-![Pantodon_east](https://github.com/user-attachments/assets/b280a57d-ab68-4eab-a546-2285c221557d)  
+<img src="https://github.com/user-attachments/assets/b280a57d-ab68-4eab-a546-2285c221557d" width="800">  
 後に触れますが、擬似的に長方形でないマップも載せることができます。  
   
 ### VehicleBuildDef  
@@ -105,7 +105,7 @@ _この建築物の位置に重ねて他の建築物を置くことは通常で�
 実際には`<emptyStructureCells>`と同じ建築物が設置されますが、ポーンたちはマップ範囲外と指定されたセルの1マス内側に向けて車両マップに登ってくることができます。  
 また、はしごやスロープなどの建築物はマップ範囲外セルに向けてのみ設置できます。  
 内部的には、マップサイズを1マス拡大した境界のセルもマップ範囲外として設定されます。  
-![OutOfBoundsCellsDesc](https://github.com/user-attachments/assets/c6264f78-c3ee-43a1-8a6a-daf35cdb607c)  
+<img src="https://github.com/user-attachments/assets/c6264f78-c3ee-43a1-8a6a-daf35cdb607c" width="500">  
   
 * `<edgeSpace>`
 はしごやスロープなどの実際の位置から、それが描画される位置への距離を小数点で指定します。`(float)`  
@@ -124,3 +124,7 @@ _この建築物の位置に重ねて他の建築物を置くことは通常で�
 	<west>0.5</west>
 </edgeSpaceEast>
 ```
+<img src="https://github.com/user-attachments/assets/47c275a8-9cc9-4b06-ad13-d65e5927c25d" width="300">  
+<img src="https://github.com/user-attachments/assets/b4cc9a7c-725e-4644-920f-63b92dbde3ca" width="490">  
+
+
