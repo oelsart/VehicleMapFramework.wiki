@@ -1,5 +1,6 @@
 Vehicle Map Framework is a framework mod to put a dedicated map on a vehicle that uses Smash Phil's Vehicle Framework.  
-https://steamcommunity.com/sharedfiles/filedetails/?id=3426502333
+[Vehicle Framework](https://steamcommunity.com/workshop/filedetails/?id=3014915404)  
+[Vehicle Map Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3426502333)  
 
 I'll leave it to the Steam Workshop to explain the features for players, and this page will explain how to create a vehicle with a map for modders. 
 Basically, of course, all of this can be done in XML!  
