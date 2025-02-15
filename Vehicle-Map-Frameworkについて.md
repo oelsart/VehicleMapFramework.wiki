@@ -2,6 +2,7 @@ Vehicle Map Frameworkは、Smash Phil氏のVehicle Frameworkを利用した車�
 https://steamcommunity.com/sharedfiles/filedetails/?id=3426502333
 
 ユーザー向けの機能説明はSteamワークショップを見てもらうとして、このページではどのようにマップ付きVehicleを作ればいいのか、モッダー向けの機能解説を行います。  
+基本的にはもちろん全てXMLで可能です！  
   
 # マップ付き車両の作り方  
 Vehicle Frameworkを使用したVehicleの作り方は知っていますか？ ここではその解説はしません。下のリンクをご覧ください。  
@@ -14,7 +15,7 @@ https://github.com/SmashPhil/Vehicle-Framework/wiki
   
 ### VehicleBuildDef  
 VehicleBuildDefはParentNameにVehicleBaseBuildable、もしくはVehicleBoatBaseBuildable（海のVehicleの場合）を指定することが推奨されます。  
-これは実際には車両マップ上での建設を禁止する単一のPlaceWorkerがあるだけに過ぎません。  
+これは実際には、車両マップ上での建設を禁止する単一のPlaceWorkerがあるだけに過ぎません。  
 ```
 <Vehicles.VehicleBuildDef Name="VehicleWithMapBaseBuildable" ParentName="VehicleBaseBuildable" Abstract="True">
 	<placeWorkers>
@@ -28,3 +29,56 @@ VehicleBuildDefはParentNameにVehicleBaseBuildable、もしくはVehicleBoatBas
 	</placeWorkers>
 </Vehicles.VehicleBuildDef>
 ```
+  
+### VehicleDef
+VehicleDefはParentNameにBaseVehiclePawnWithMap（地上のVehicleの場合）、BaseVehiclePawnWithMapHover（地上のホバーVehicleの場合）、BaseSeaVehiclePawnWithMap（海のVehicleの場合）、BaseSeaVehiclePawnWithMapHover（海のホバーVehicleの場合）を指定することが推奨されます。  
+これは実際には、車両の`thingClass`の指定、レイダーが車両を使うことができるかを指定する`enabled`のタグが含まれているに過ぎません。  
+```
+<Vehicles.VehicleDef Name="BaseVehiclePawnWithMap" ParentName="BaseVehiclePawn" Abstract="True">
+	<thingClass>VehicleInteriors.VehiclePawnWithMap</thingClass>
+	<enabled>Player</enabled>
+</Vehicles.VehicleDef>
+
+<Vehicles.VehicleDef Name="BaseVehiclePawnWithMapHover" ParentName="BaseVehiclePawn" Abstract="True">
+	<thingClass>VehicleInteriors.VehiclePawnWithMap_Hover</thingClass>
+	<enabled>Player</enabled>
+</Vehicles.VehicleDef>
+
+<Vehicles.VehicleDef Name="BaseSeaVehiclePawnWithMap" ParentName="BaseSeaVehicle" Abstract="True">
+	<thingClass>VehicleInteriors.VehiclePawnWithMap</thingClass>
+	<enabled>Player</enabled>
+</Vehicles.VehicleDef>
+
+<Vehicles.VehicleDef Name="BaseSeaVehiclePawnWithMapHover" ParentName="BaseSeaVehicle" Abstract="True">
+	<thingClass>VehicleInteriors.VehiclePawnWithMap_Hover</thingClass>
+	<enabled>Player</enabled>
+</Vehicles.VehicleDef>
+```
+  
+> **_ホバーVehicleとは？_**  
+> エンジンがOnの時浮いているかのように描画のオフセットが行われるVehicleです（Map Vehiclesのグリプト、パントドンのような）。  
+> また、リフトファンの建設が許可されます。今のところはそれ以外の違いはありません。  
+  
+もう一つ必要なことは、VehicleDefに`VehicleInteriors.VehicleMapProps`というModExtensionを指定することです。  
+**_例（パントドン）_**  
+```
+<modExtensions>
+	<li Class="VehicleInteriors.VehicleMapProps">
+		<size>(7,15)</size>
+		<offsetNorth>(0,0,0.615234375)</offsetNorth>
+		<offsetSouth>(0,0,-0.029296875)</offsetSouth>
+		<offsetEast>(0.259765625,0,0.205078125)</offsetEast>
+		<filledStructureCellRects>
+			<li>(0,5,0,14)</li>
+			<li>(6,5,6,14)</li>
+		</filledStructureCellRects>
+	</li>
+</modExtensions>
+```
+各タグの説明をします。 
+* `<size>`  
+Vehicleが北向きの時を基準とした、マップサイズです。`(x,y)`  
+
+* `<offset>`
+Vehicleが各方向を向いている時の、Vehicleの描画位置（中央）からのオフセット（マップ中央）です。`(x,y,z)`  
+8方向分の指定をすることができますが、例のように必要な分を入力すれば適宜反転したりして調節されます。  
