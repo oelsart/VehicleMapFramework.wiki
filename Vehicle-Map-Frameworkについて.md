@@ -60,6 +60,7 @@ VehicleDefはParentNameにBaseVehiclePawnWithMap（地上のVehicleの場合）�
 > また、リフトファンの建設が許可されます。今のところはそれ以外の違いはありません。  
   
 もう一つ必要なことは、VehicleDefに`VehicleInteriors.VehicleMapProps`というModExtensionを指定することです。  
+  
 **_例（パントドン）_**  
 ```
 <modExtensions>
@@ -104,3 +105,22 @@ _この建築物の位置に重ねて他の建築物を置くことは通常で�
 実際には`<emptyStructureCells>`と同じ建築物が設置されますが、ポーンたちはマップ範囲外と指定されたセルの1マス内側に向けて車両マップに登ってくることができます。  
 また、はしごやスロープなどの建築物はマップ範囲外セルに向けてのみ設置できます。  
 内部的には、マップサイズを1マス拡大した境界のセルもマップ範囲外として設定されます。  
+![OutOfBoundsCellsDesc](https://github.com/user-attachments/assets/c6264f78-c3ee-43a1-8a6a-daf35cdb607c)  
+  
+* `<edgeSpace>`
+はしごやスロープなどの実際の位置から、それが描画される位置への距離を小数点で指定します。`(float)`  
+8方向×4方向で距離を指定できますが、例のように必要な分を入力すれば適宜反転したりして調節されます。  
+  
+**_例（荷車）_**  
+```
+<edgeSpaceNorth>
+	<north>0.75</north>
+	<south>0.15</south>
+	<east>0.3984375</east>
+</edgeSpaceNorth>
+<edgeSpaceEast>
+	<north>0.5</north>
+	<east>0.15</east>
+	<west>0.5</west>
+</edgeSpaceEast>
+```
