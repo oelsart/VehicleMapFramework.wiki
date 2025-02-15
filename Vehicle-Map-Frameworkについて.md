@@ -1,5 +1,6 @@
 Vehicle Map Frameworkは、Smash Phil氏のVehicle Frameworkを利用した車両に、専用のマップを載せるためのフレームワークMODです。  
-https://steamcommunity.com/sharedfiles/filedetails/?id=3426502333
+[Vehicle Framework](https://steamcommunity.com/workshop/filedetails/?id=3014915404)  
+[Vehicle Map Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3426502333)  
 
 ユーザー向けの機能説明はSteamワークショップを見てもらうとして、このページではどのようにマップ付きVehicleを作ればいいのか、モッダー向けの機能解説を行います。  
 基本的にはもちろん全てXMLで可能です！  
