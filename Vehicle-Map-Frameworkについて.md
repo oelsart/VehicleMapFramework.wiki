@@ -4,6 +4,7 @@ Vehicle Map Frameworkは、Smash Phil氏のVehicle Frameworkを利用した車�
 
 ユーザー向けの機能説明はSteamワークショップを見てもらうとして、このページではどのようにマップ付きVehicleを作ればいいのか、モッダー向けの機能解説を行います。  
 基本的にはもちろん全てXMLで可能です！  
+質問は、作者の[Discordサーバー](https://discord.gg/zTAv9zb65A)で受け付けています。日本のRimWorld Discordコミュニティ（RimMod相談所）でもいいよ！
   
 # マップ付き車両の作り方  
 Vehicle Frameworkを使用したVehicleの作り方は知っていますか？ ここではその解説はしません。下のリンクをご覧ください。  
