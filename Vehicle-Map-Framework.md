@@ -17,7 +17,7 @@ As will be mentioned later, a pseudo-non-rectangular map can also be placed.
 ### VehicleBuildDef  
 It is recommended that VehicleBuildDef specify VehicleBaseBuildable or VehicleBoatBaseBuildable (for sea vehicle) for `ParentName`.  
 This is actually just having a single PlaceWorker that forbids construction on the vehicle map.
-```
+```xml
 <Vehicles.VehicleBuildDef Name="VehicleWithMapBaseBuildable" ParentName="VehicleBaseBuildable" Abstract="True">
 	<placeWorkers>
 		<li>VehicleInteriors.PlaceWorker_ForbidOnVehicle</li>
@@ -34,7 +34,7 @@ This is actually just having a single PlaceWorker that forbids construction on t
 ### VehicleDef
 It is recommended that VehicleDef specify BaseVehiclePawnWithMap (for land vehicle), BaseVehiclePawnWithMapHover (for land hover vehicle), BaseSeaVehiclePawnWithMap (for sea vehicle), and BaseSeaVehiclePawnWithMapHover (for sea hover vehicle) for `ParentName`.  
 This actually just specifies the `thingClass` of the vehicle, and contains an `enabled` tag that specifies whether the raider can use the vehicle.  
-```
+```xml
 <Vehicles.VehicleDef Name="BaseVehiclePawnWithMap" ParentName="BaseVehiclePawn" Abstract="True">
 	<thingClass>VehicleInteriors.VehiclePawnWithMap</thingClass>
 	<enabled>Player</enabled>
@@ -63,7 +63,7 @@ This actually just specifies the `thingClass` of the vehicle, and contains an `e
 Another thing you need to do is to specify a ModExtension called `VehicleInteriors.VehicleMapProps` in the VehicleDef.  
   
 **_Example (Pantodon)_**  
-```
+```xml
 <modExtensions>
 	<li Class="VehicleInteriors.VehicleMapProps">
 		<size>(7,15)</size>
@@ -114,7 +114,7 @@ Specify the distance, in float value, from the actual position of the ladder or 
 You can specify the distance in 8 directions x 4 directions, but as shown in the example, if you enter the required values, it will be adjusted by inverting it as appropriate.  
   
 **_Example (Cart)_**  
-```
+```xml
 <edgeSpaceNorth>
 	<north>0.75</north>
 	<south>0.15</south>
