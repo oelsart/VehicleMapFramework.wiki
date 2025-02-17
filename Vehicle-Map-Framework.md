@@ -4,6 +4,7 @@ Vehicle Map Framework is a framework mod to put a dedicated map on a vehicle tha
 
 I'll leave it to the Steam Workshop to explain the features for players, and this page will explain how to create a vehicle with a map for modders. 
 Basically, of course, all of this can be done in XML!  
+All questions are welcome on my [Discord](https://discord.gg/zTAv9zb65A) server.
   
 # How to create a vehicle with a map  
 Do you know how to create vehicles using the Vehicle Framework? I will not explain it here. Please see the link below.  
