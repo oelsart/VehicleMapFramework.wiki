@@ -31,6 +31,10 @@ VehicleBuildDefはParentNameにVehicleBaseBuildable、もしくはVehicleBoatBas
 	</placeWorkers>
 </Vehicles.VehicleBuildDef>
 ```
+大きな海上Vehicleのため、海（Deep Water）の上に建設できるようにする以下のタグが用意されています。  
+```xml
+<terrainAffordanceNeeded>VMF_DeepWater</terrainAffordanceNeeded>
+```
   
 ### VehicleDef
 VehicleDefはParentNameにBaseVehiclePawnWithMap（地上のVehicleの場合）、BaseVehiclePawnWithMapHover（地上のホバーVehicleの場合）、BaseSeaVehiclePawnWithMap（海のVehicleの場合）、BaseSeaVehiclePawnWithMapHover（海のホバーVehicleの場合）を指定することが推奨されます。  
