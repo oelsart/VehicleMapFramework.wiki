@@ -31,6 +31,10 @@ This is actually just having a single PlaceWorker that forbids construction on t
 	</placeWorkers>
 </Vehicles.VehicleBuildDef>
 ```
+For large seavehicles, the following tags may be used to allow construction over deep water.  
+```xml
+<terrainAffordanceNeeded>VMF_DeepWater</terrainAffordanceNeeded>
+```
   
 ### VehicleDef
 It is recommended that VehicleDef specify BaseVehiclePawnWithMap (for land vehicle), BaseVehiclePawnWithMapHover (for land hover vehicle), BaseSeaVehiclePawnWithMap (for sea vehicle), and BaseSeaVehiclePawnWithMapHover (for sea hover vehicle) for `ParentName`.  
