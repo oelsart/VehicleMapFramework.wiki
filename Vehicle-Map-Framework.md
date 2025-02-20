@@ -114,7 +114,7 @@ Internally, edge cells that are expanded by 1 than the map size are also set as 
 <img src="https://github.com/user-attachments/assets/c6264f78-c3ee-43a1-8a6a-daf35cdb607c" width="500">  
   
   
-* `<edgeSpace>`
+* `<edgeSpace>`  
 Specify the distance, in float value, from the actual position of the ladder or ramp to where it will be drawn.`(float)`  
 You can specify the distance in 8 directions x 4 directions, but as shown in the example, if you enter the required values, it will be adjusted by inverting it as appropriate.  
   
