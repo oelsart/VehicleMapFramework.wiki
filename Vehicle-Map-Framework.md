@@ -91,17 +91,17 @@ The offset (map center) from the vehicle's drawing position (center) when the ve
 You can specify 8 directions, but as shown in the example, if you fill in the required values, it will be adjusted by inverting it as needed.  
   
 * `<filledStructureCellRects>`  
-Adds a transparent building to the map in the specified area that is indestructible and whose damage is absorbed by the vehicle.(fillPercent=1)`(x1,y1,x2,y2)`
+Adds a transparent building to the map in the specified area that is indestructible and whose damage is absorbed by the vehicle.(fillPercent=1)`(x1,y1,x2,y2)`  
 This virtually makes the map non-rectangular.  
-You can also use `<filledStructureCells>` to specify one square at a time.`(x,y)`
+You can also use `<filledStructureCells>` to specify one square at a time.`(x,y)`  
 _Bullets (Projectile) recognize this building._  
 _Designator (the feature that focuses on the vehicle map when you build) does not recognize this building._  
 _It is usually not possible to place another building on top of this building in this position, but in god mode it is possible._  
   
 * `<emptyStructureCellRects>`  
-Adds a transparent building to the map in the specified area that is indestructible and whose damage is absorbed by the vehicle.(fillPercent=0)`(x1,y1,x2,y2)`
+Adds a transparent building to the map in the specified area that is indestructible and whose damage is absorbed by the vehicle.(fillPercent=0)`(x1,y1,x2,y2)`  
 This virtually makes the map non-rectangular.  
-You can also use `<emptyStructureCells>` to specify one square at a time.`(x,y)`
+You can also use `<emptyStructureCells>` to specify one square at a time.`(x,y)`  
 _Bullets (Projectile) **not** recognize this building._  
 _Designator (the feature that focuses on the vehicle map when you build) does not recognize this building._  
 _It is usually not possible to place another building on top of this building in this position, but in god mode it is possible._  
