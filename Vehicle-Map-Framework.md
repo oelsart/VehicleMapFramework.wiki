@@ -106,7 +106,7 @@ _Bullets (Projectile) **not** recognize this building._
 _Designator (the feature that focuses on the vehicle map when you build) does not recognize this building._  
 _It is usually not possible to place another building on top of this building in this position, but in god mode it is possible._  
   
-* `<outOfBoundsCellRects>`
+* `<outOfBoundsCellRects>`  
 Specified area is set as out of bounds of the map.`(x1,y1,x2,y2)`  
 Actually, the same buildings as `<emptyStructureCells>` will be installed, but the pawns can come up to the vehicle map towards the inside of one square of the cell designated as out of bounds of the map.  
 In addition, ladders and ramps can only be placed facing to out of bounds cells.  
