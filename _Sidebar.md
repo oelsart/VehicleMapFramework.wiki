@@ -15,6 +15,7 @@
 
 </details>
 
+***  
 [Vehicle Map Framework (EN)](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Map-Framework-%5B1.6%5D)  
 * [How To Create Map Vehicle](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Map-Framework#how-to-create-a-vehicle-with-a-map)  
 * [Vehicle Overlay](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Overlay)  
