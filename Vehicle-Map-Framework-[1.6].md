@@ -65,7 +65,7 @@ This actually just specifies the `thingClass` of the vehicle, and contains an `e
 > Vehicles that are offset in drawing as if they were floating when the engine is On (like Glypto and Pantodon in Map Vehicles).  
 > Also, the construction of lift fan will be permitted. There are no other differences at this time.  
   
-Another thing you need to do is to specify a ModExtension called `VehicleInteriors.VehicleMapProps` in the VehicleDef.  
+Another thing you need to do is to specify a ModExtension called `VehicleMapFramework.VehicleMapProps` in the VehicleDef.  
   
 **_Example (Pantodon)_**  
 ```xml
