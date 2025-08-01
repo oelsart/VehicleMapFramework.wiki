@@ -4,7 +4,7 @@
 
 ***  
 [Vehicle Map Framework (EN)](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Map-Framework-%5B1.5%5D)  
-* [How To Create Map Vehicle](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Map-Framework#how-to-create-a-vehicle-with-a-map)  
+* [How To Create Map Vehicle](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Map-Framework-%5B1.5%5D#how-to-create-a-vehicle-with-a-map)  
 * [Vehicle Overlay](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Overlay)  
 * [How To Create Buildable Upgrade](https://github.com/oelsart/VehicleMapFramework/wiki/How-To-Create-Buidable-Upgrade)
 ***  
@@ -17,7 +17,7 @@
 
 ***  
 [Vehicle Map Framework (EN)](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Map-Framework-%5B1.6%5D)  
-* [How To Create Map Vehicle](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Map-Framework#how-to-create-a-vehicle-with-a-map)  
+* [How To Create Map Vehicle](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Map-Framework-%5B1.6%5D#how-to-create-a-vehicle-with-a-map)  
 * [Vehicle Overlay](https://github.com/oelsart/VehicleMapFramework/wiki/Vehicle-Overlay)  
 * [How To Create Buildable Upgrade](https://github.com/oelsart/VehicleMapFramework/wiki/How-To-Create-Buidable-Upgrade)
 ***  
