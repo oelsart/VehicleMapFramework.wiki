@@ -15,7 +15,7 @@ Add the graphic overlay to `<drawProperties>` in VehicleDef.
 				<graphicClass>VehicleMapFramework.Graphic_VehicleOpacity</graphicClass>
 				<shaderType>CutoutComplexPattern</shaderType>
 				<pattern>VMF_RGBMask</pattern>
-				<layer>1500</layer>
+				<layer>100</layer>
 				<drawSize>(10, 20)</drawSize>
 			</graphicData>
 		</li>
