@@ -58,7 +58,7 @@ Add the graphic overlay to `<drawProperties>` in VehicleDef.
 	</graphicOverlays>
 </drawProperties>
 ```  
-Add the following statement to comps with the same `<identifier>` as the graphic overlay.
+Add the following statement to comps with the same `<identifier>` as the graphic overlay.  
 **_Example (Glypto)_**  
 ```xml
 <li Class="VehicleMapFramework.CompProperties_EngineLightOverlay">
