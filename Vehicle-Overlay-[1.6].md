@@ -24,7 +24,7 @@ Add the graphic overlay to `<drawProperties>` in VehicleDef.
 ```  
 * `<identifier>` should be a unique string to add an overlay to the vehicle.  
 * Specify `VehicleMapFramework.Graphic_VehicleOpacity` for `<graphicClass>`  
-* The `<layer>` tag needs to be about 1500 to appear above the things on the vehicle map. If it is too large, it will come behind the camera.  
+* The `<layer>` tag needs to be about 100 to appear above the things on the vehicle map. If it is too large, it will come behind the camera.  
 
 Add the following statement to comps with the same `<identifier>` as the graphic overlay.
 **_Example (Pantodon)_**  
