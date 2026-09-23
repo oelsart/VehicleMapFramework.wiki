@@ -25,7 +25,7 @@ The following mods are those for which compatibility issues have been reported i
 | Dubs Rimatomics | [1127530465](https://steamcommunity.com/workshop/filedetails/?id=1127530465) | Compatible | Patches for shields and visuals. |
 | Adaptive Storage Framework | [3033901359](https://steamcommunity.com/workshop/filedetails/?id=3033901359) | Compatible | Patches for visuals. |
 | Allow Tool | [761421485](https://steamcommunity.com/workshop/filedetails/?id=761421485) | Compatible | Select similar, etc. |
-| Animal Cages | [3416360282](https://steamcommunity.com/workshop/filedetails/?id=3416360282) | Compatible | Avoid conflict. |
+| Animal Cages (Continued) | [3416360282](https://steamcommunity.com/workshop/filedetails/?id=3416360282) | Compatible | Avoid conflict. |
 | Aquariums! | [3478462020](https://steamcommunity.com/workshop/filedetails/?id=3478462020) | Compatible | Patches for visuals. |
 | Auto Apparel Pickup | [3373492432](https://steamcommunity.com/workshop/filedetails/?id=3373492432) | Compatible | Avoid conflict. |
 | [KV] Call Trade Ships (Continued) | [3722921543](https://steamcommunity.com/workshop/filedetails/?id=3722921543) | Compatible | Avoid conflict. |
