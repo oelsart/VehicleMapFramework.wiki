@@ -29,7 +29,7 @@ The following mods are those for which compatibility issues have been reported i
 | Aquariums! | [3478462020](https://steamcommunity.com/workshop/filedetails/?id=3478462020) | Compatible | Patches for visuals. |
 | Auto Apparel Pickup | [3373492432](https://steamcommunity.com/workshop/filedetails/?id=3373492432) | Compatible | Avoid conflict. |
 | [KV] Call Trade Ships (Continued) | [3722921543](https://steamcommunity.com/workshop/filedetails/?id=3722921543) | Compatible | Avoid conflict. |
-| [LTO] Colony Groups | [2345493945](https://steamcommunity.com/workshop/filedetails/?id=2345493945) | Avoid conflict. |
+| [LTO] Colony Groups | [2345493945](https://steamcommunity.com/workshop/filedetails/?id=2345493945) | Compatible | Avoid conflict. |
 | CeleTech Arsenal MKIII | [3446237098](https://steamcommunity.com/workshop/filedetails/?id=3446237098) | Compatible | Patches for Shields, various turret systems, and visuals. |
 | Cut plants before building (Continued) | [3286376165](https://steamcommunity.com/workshop/filedetails/?id=3286376165) | Compatible | Cut plants on the vehicle map. |
 | [Og] Do Not Hit Me| [3517175012](https://steamcommunity.com/workshop/filedetails/?id=3517175012) | Compatible | Support for ignoring targets on the vehicle map. |
