@@ -78,7 +78,7 @@ The following mods are those for which compatibility issues have been reported i
 | Avoid Friendly Fire - 1.6 | [3532871145](https://steamcommunity.com/workshop/filedetails/?id=3532871145) | Compatible | Cross-map support for mod features (including visuals). |
 | Pen Tool | [3802032538](https://steamcommunity.com/workshop/filedetails/?id=3802032538) | Compatible | Support for using its tool on the vehicle map. |
 | Resource Delivery Helper | [3696859196](https://steamcommunity.com/workshop/filedetails/?id=3696859196) | Compatible | Support for display on the vehicle map. |
-| [BTD] Gravship Roof-Mounted Turrets | [3696623036](https://steamcommunity.com/sharedfiles/filedetails/?id=3696623036) | Support for roof turrets. |
+| [BTD] Gravship Roof-Mounted Turrets | [3696623036](https://steamcommunity.com/sharedfiles/filedetails/?id=3696623036) | Compatible | Support for roof turrets. |
 
 ## Items prohibited from being placed on the vehicle map by XML patches
 | Mod name | Workshop | Items |
