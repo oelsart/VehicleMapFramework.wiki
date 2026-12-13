@@ -51,6 +51,7 @@ The following mods are those for which compatibility issues have been reported i
 | Pause other settlements simulation | [3526657761](https://steamcommunity.com/workshop/filedetails/?id=3526657761) | Compatible | Whether a vehicle map simulation is performed depends on the determination made by the ground map. |
 | Project RimFactory Revived | [2033979700](https://steamcommunity.com/workshop/filedetails/?id=2033979700) | Compatible | Avoid conflict. |
 | Pick Up And Haul | [1279012058](https://steamcommunity.com/workshop/filedetails/?id=1279012058) | Compatible | Support for the cross-map hauling. |
+| Pick Up And Haul - Continued | [3526273433](https://steamcommunity.com/sharedfiles/filedetails/?id=3526273433) | Compatible | Same as above. |
 | ReGrowth 2 | [2260097569](https://steamcommunity.com/workshop/filedetails/?id=2260097569) | Compatible | Drawing zones for smart farming features. |
 | A RimWorld of Magic | [1201382956](https://steamcommunity.com/workshop/filedetails/?id=1201382956) | Compatible<br>(should be) | Bulk patches for various abilities. Some abilities may not work properly with cross-map. |
 | Smarter Construction | [2202185773](https://steamcommunity.com/workshop/filedetails/?id=2202185773) | Compatible | Avoid conflict. |
@@ -77,6 +78,7 @@ The following mods are those for which compatibility issues have been reported i
 | Avoid Friendly Fire - 1.6 | [3532871145](https://steamcommunity.com/workshop/filedetails/?id=3532871145) | Compatible | Cross-map support for mod features (including visuals). |
 | Pen Tool | [3802032538](https://steamcommunity.com/workshop/filedetails/?id=3802032538) | Compatible | Support for using its tool on the vehicle map. |
 | Resource Delivery Helper | [3696859196](https://steamcommunity.com/workshop/filedetails/?id=3696859196) | Compatible | Support for display on the vehicle map. |
+| [BTD] Gravship Roof-Mounted Turrets | [3696623036](https://steamcommunity.com/sharedfiles/filedetails/?id=3696623036) | Support for roof turrets. |
 
 ## Items prohibited from being placed on the vehicle map by XML patches
 | Mod name | Workshop | Items |
